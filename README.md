@@ -40,4 +40,4 @@ packages:
 
 Run it locally with `streamlit run app.py`.
 
-**Deployed app:** *(add your Streamlit Community Cloud URL here)*
+**Deployed app:** [*(add your Streamlit Community Cloud URL here)*](https://week-9-atdiallo.streamlit.app/)
