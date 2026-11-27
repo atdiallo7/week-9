@@ -33,3 +33,11 @@ packages:
 3. Create *and activate* an environment using uv.
 4. Install the packages used for this week [using the requirements.txt file](https://docs.astral.sh/uv/guides/migration/pip-to-project/#requirements-files) (with `uv pip install -r requirements.txt`). Or, use an existing environment with the above minimum configuration. *Tip: Start with an empty environment and use the requirements.txt option to build the same environment used by the autograder.*
 5. Edit your repository, commit as you go, and push your changes to your fork.
+
+## coffee price app
+
+*app.py* estimates a coffee's typical (median) price per 100g from its roaster's country and roast type, using the `GroupEstimate` model in *apputil.py*. The model is "trained" and pickled by *train.py* (`python train.py` creates *model.pickle*). If a country/roast pair isn't in the data, the estimate falls back to the median price for that country.
+
+Run it locally with `streamlit run app.py`.
+
+**Deployed app:** *(add your Streamlit Community Cloud URL here)*
